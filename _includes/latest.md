@@ -1,3 +1,15 @@
+### Le Pen : supprimer l'abattement de 10 % des retraités, c'est 5,6 Md€ d'impôt en plus, pas 8 Md€
+
+*RN · Fiscalité, retraites · 26 novembre 2026*
+
+**Ce qu'ils disent.** Le 20 novembre 2026 sur X, Marine Le Pen a déclaré que « la suppression de cet abattement de 10 % pour les retraités représenterait une hausse d'impôts de 8 milliards d'euros ». Elle promet de rétablir l'abattement si elle est élue. Le 24 novembre, le Sénat a rejeté la suppression complète et voté un plafond de 1 000 € par foyer.
+
+**Ce que disent les chiffres.** Selon l'annexe « Évaluation des voies et moyens » du projet de budget 2027, cet abattement a réduit l'impôt sur le revenu de 5,35 Md€ en 2025. Le coût prévu pour 2026 est de 5,60 Md€. Le supprimer rapporterait donc environ 5,6 Md€ par an, soit 2,4 Md€ de moins que les 8 Md€ annoncés. Le chiffre de la candidate est environ 43 % trop élevé (notre calcul). L'abattement profite à 15,3 millions de ménages, soit environ 350 € par ménage en moyenne en 2025 (notre calcul). Le plafond de 3 000 € prévu dans le projet initial du gouvernement en réduisait le coût de 1,1 Md€ en 2027.
+
+**En une phrase.** Supprimer l'abattement de 10 % des retraités augmenterait l'impôt sur le revenu d'environ 5,6 milliards d'euros par an, pas de 8 milliards.
+
+**Sources.** [Marine Le Pen sur X, 20/11/2026](https://x.com/MLP_officiel/status/2123739294020075913) ; [Le JDD, 24/11/2026](https://www.lejdd.fr/politique/abattement-fiscal-des-retraites-que-proposent-les-candidats-a-la-presidentielle-189576) ; [Évaluation des voies et moyens, tome II, annexe au PLF 2027, p. 28 et 68](https://www.budget.gouv.fr/documentation/file-download/34342)
+
 ### Attal : au rythme américain depuis 2000, la productivité française serait 28 % plus élevée, pas 50 %
 
 *Renaissance · Salaires, productivité · 21 novembre 2026*

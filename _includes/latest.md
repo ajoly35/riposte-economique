@@ -1,3 +1,15 @@
+### Bardella : l'octroi de mer pèse en moyenne 5 % du prix final, l'alimentation coûte 40 % de plus aux Antilles
+
+*RN · Outre-mer, prix · 6 décembre 2026*
+
+**Ce qu'ils disent.** Le 2 décembre 2026 à Baie-Mahault, en Guadeloupe, Jordan Bardella a promis de « supprimer cet octroi de mer », une taxe qui selon lui « renchérit mécaniquement le coût de la vie ». Le 3 décembre sur LCI, il a présenté cette suppression comme le moyen de réduire la facture alimentaire.
+
+**Ce que disent les chiffres.** Selon l'Insee, en 2022, les produits alimentaires étaient 42 % plus chers en Guadeloupe qu'en France métropolitaine, et 40 % plus chers en Martinique. Comme toute taxe, l'octroi de mer augmente les prix. Mais selon la délégation sénatoriale aux outre-mer, les études estiment sa part dans le prix final entre 4,5 et 5 % en moyenne. Le Sénat en conclut qu'il ne peut expliquer à lui seul ou de manière prédominante l'écart de prix avec l'Hexagone, a fortiori sur l'alimentation. Les taux sont toutefois plus élevés en Guadeloupe et en Martinique sur certains produits de base. Pour les collectivités, l'octroi de mer a rapporté 1,64 Md€ en 2022 dans les cinq départements d'outre-mer, dont 719 M€ en Guadeloupe et en Martinique (notre calcul, d'après la Cour des comptes). C'est l'ordre de grandeur de ce que l'État devrait compenser chaque année. Ce serait un peu moins si la taxe reste sur les produits qui concurrencent la production locale, comme le prévoit le RN.
+
+**En une phrase.** Supprimer l'octroi de mer coûterait jusqu'à 1,6 milliard d'euros par an à l'État, pour une taxe qui pèse en moyenne 5 % des prix, quand l'alimentation coûte 40 % de plus aux Antilles.
+
+**Sources.** [Outremers360, d'après l'AFP, 03/12/2026](https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-en-guadeloupe-jordan-bardella-fait-campagne-sur-leau-la-vie-chere-et-linsecurite) ; [Politique Matin, 03/12/2026](https://www.politiquematin.fr/jordan-bardella-lci-guadeloupe-octroi-de-mer-3-decembre-2026) ; [Insee Première n° 1958, 11/07/2023](https://www.insee.fr/fr/statistiques/7648939) ; [Sénat, rapport d'information n° 514 sur la vie chère outre-mer, avril 2025, p. 27, 43 à 45](https://www.senat.fr/rap/r24-514/r24-5141.pdf)
+
 ### Le Pen : supprimer l'abattement de 10 % des retraités, c'est 5,6 Md€ d'impôt en plus, pas 8 Md€
 
 *RN · Fiscalité, retraites · 26 novembre 2026*

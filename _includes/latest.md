@@ -1,3 +1,15 @@
+### Bardella : outre-mer, les prix sont 9 à 16 % plus élevés qu'en métropole, les 40 % ne concernent que l'alimentation
+
+*RN · Outre-mer, prix · 8 décembre 2026*
+
+**Ce qu'ils disent.** Le 7 décembre 2026, au « 20 Heures » de France 2, Jordan Bardella a parlé de son déplacement en Guadeloupe et en Martinique : « ce que j'ai vu en Outre-mer [...] La vie est 40% plus chère ».
+
+**Ce que disent les chiffres.** Selon l'Insee, en 2022, le niveau général des prix était 16 % plus élevé en Guadeloupe qu'en France métropolitaine. L'écart était de 14 % en Martinique et en Guyane, 10 % à Mayotte (hors loyers) et 9 % à La Réunion. Pour consommer comme un ménage moyen de l'Hexagone, il fallait dépenser 19 % de plus en Guadeloupe et 17 % de plus en Martinique. L'écart d'environ 40 % existe, mais pour l'alimentation seulement : +42 % en Guadeloupe et +40 % en Martinique. L'alimentation représente environ 15 % de la consommation des ménages. L'écart de prix global a augmenté depuis 2015, de 3 points en Guadeloupe et de 2 points en Martinique.
+
+**En une phrase.** Outre-mer, l'alimentation coûte environ 40 % plus cher qu'en métropole, mais l'ensemble des prix est 9 à 16 % plus élevé, pas 40 %.
+
+**Sources.** [franceinfo, 07/12/2026](https://www.franceinfo.fr/politique/budget-2027-nous-sommes-conscients-du-risque-que-ferait-courir-la-chute-d-un-gouvernement-a-quelques-semaines-du-premier-tour-de-l-election-presidentielle-assure-jordan-bardella_8318937.html) ; [Insee Première n° 1958, 11/07/2023](https://www.insee.fr/fr/statistiques/7648939)
+
 ### Bardella : l'octroi de mer pèse en moyenne 5 % du prix final, l'alimentation coûte 40 % de plus aux Antilles
 
 *RN · Outre-mer, prix · 6 décembre 2026*

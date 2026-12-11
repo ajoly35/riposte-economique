@@ -1,3 +1,15 @@
+### Philippe : en vingt ans, le déficit est resté à 3 % du PIB ou moins quatre fois, pas deux
+
+*Horizons · Déficit, règles budgétaires européennes · 11 décembre 2026*
+
+**Ce qu'ils disent.** Le 9 décembre 2026 sur BFMTV, Édouard Philippe a déclaré à propos de la règle européenne d'un déficit public limité à 3 % du PIB : « On a respecté cette règle deux fois au cours des vingt dernières années. » Il a ajouté : « j'étais Premier ministre, c'était en 2018 et en 2019 ».
+
+**Ce que disent les chiffres.** Selon Eurostat, le déficit public de la France était de 2,3 % du PIB en 2018 et de 2,4 % en 2019. Il était aussi de 2,7 % du PIB en 2006 et de 3,0 % en 2007, soit 2,99 % avant arrondi (notre calcul, d'après les montants en euros publiés par Eurostat). De 2006 à 2025, le déficit n'a donc pas dépassé 3 % du PIB quatre années sur vingt, et non deux. Les seize autres années, il a été compris entre 3,4 % du PIB (2017) et 8,9 % (2020). En 2025, il était de 5,1 % du PIB.
+
+**En une phrase.** Sur les vingt dernières années, la France a tenu son déficit à 3 % du PIB ou moins quatre fois, en 2006, 2007, 2018 et 2019, et non deux fois.
+
+**Sources.** [franceinfo, Le vrai du faux, 10/12/2026](https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-est-il-vrai-qu-edouard-philippe-est-le-seul-premier-ministre-a-avoir-maintenu-le-deficit-a-3-du-pib-ou-moins-en-20-ans_8300544.html) ; [Eurostat, déficit public de la France en % du PIB, 2000 à 2025, mise à jour du 21/10/2026, consultée le 11/12/2026](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=FR&na_item=B9&sector=S13&unit=PC_GDP&sinceTimePeriod=2000) ; [Eurostat, déficit public et PIB de la France en millions d'euros, consultée le 11/12/2026](https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10dd_edpt1?geo=FR&na_item=B9&sector=S13&unit=MIO_EUR&sinceTimePeriod=2005)
+
 ### Bardella : outre-mer, les prix sont 9 à 16 % plus élevés qu'en métropole, les 40 % ne concernent que l'alimentation
 
 *RN · Outre-mer, prix · 8 décembre 2026*
